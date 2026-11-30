@@ -20977,6 +20977,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="snjulebu.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="snk-corp.co.jp" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="snk-corp.info" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="snkesports.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="snkplaymore.info" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="snmc.io" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="snow.me" type=FWD
