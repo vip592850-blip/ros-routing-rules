@@ -1345,6 +1345,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="alibabacloud.com.my" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="alibabacloud.com.sg" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="alibabacloud.com.tw" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="alibabacloudsso.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="alicloud.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="alienware.ae" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="alienware.at" type=FWD
@@ -26566,7 +26567,6 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="apkmirror.disqus.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="apl-hamivideo.cdn.hinet.net" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="apple-tv-plus-press.apple.com" type=FWD
-/ip dns static add forward-to=8.8.8.8 match-subdomain=no name="apple.com.akadns.net" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="appleworldwidedeveloper.hb-api.omtrdc.net" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="appleworldwidedeveloper.sc.omtrdc.net" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="appsgenaiserver-pa.clients.google.com" type=FWD
@@ -26618,7 +26618,6 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="cloudaicompanion.googleapis.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="cloudcode-pa.googleapis.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="cloudsync-prod.s3.amazonaws.com" type=FWD
-/ip dns static add forward-to=8.8.8.8 match-subdomain=no name="configuration-lb.ls-apple.com.akadns.net" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="copilot-proxy.githubusercontent.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="copilot-telemetry-service.githubusercontent.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="copilot-telemetry.githubusercontent.com" type=FWD
@@ -26931,7 +26930,6 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="pubg1.battleye.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="public-us-pingsx.api.clonoth.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="publicca.googleapis.com" type=FWD
-/ip dns static add forward-to=8.8.8.8 match-subdomain=no name="push-apple.com.akadns.net" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="pvr-hamivideo.cdn.hinet.net" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="q676790b.pmhcjk.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="qualcomm.sc.omtrdc.net" type=FWD
@@ -27284,7 +27282,6 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="wwis-dubc1-vip97.adobe.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="wwis-dubc1-vip98.adobe.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="wwis-dubc1-vip99.adobe.com" type=FWD
-/ip dns static add forward-to=8.8.8.8 match-subdomain=no name="www-cdn.icloud.com.akadns.net" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="www.microsoft.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="www.quora.com.cdn.cloudflare.net" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="xtls.github.io" type=FWD
