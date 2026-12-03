@@ -23678,6 +23678,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="viber.co" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="viber.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="viber.me" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="vibes.ai" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="victimsofcommunism.org" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="vid.me" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="vidble.com" type=FWD
@@ -25921,6 +25922,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="yb-payment.ru" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="yccdn.ru" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="yclients.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="yclients.ru" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="ycombinator.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="ydb.tech" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="ydn.com.tw" type=FWD
