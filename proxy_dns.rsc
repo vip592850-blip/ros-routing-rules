@@ -17514,6 +17514,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="open.firstory.me" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="openai.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="openai.org" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="openaimerge.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="openamt.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="openapiplatform.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="openapiservice.com" type=FWD
@@ -17999,6 +18000,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="paywb.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="paywb.ru" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="payypal.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="payzonaecom.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="pbabes.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="pbjar1205.pro" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="pbs.org" type=FWD
@@ -19161,6 +19163,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="qcomgeo2.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="qctconnect.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="qdiehzz7.me" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="qgcmz.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="qgirl.com.tw" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="qi-gong.me" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="qianbai.tw" type=FWD
@@ -20217,6 +20220,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="search.aol.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="search.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="search.xxx" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="searchgpt.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="searchlightpictures.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="searx.me" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="seasidestory.tokyo" type=FWD
@@ -24370,6 +24374,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="waccas.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="wadax.ne.jp" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="waffle1999.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="waifulabs.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="waildberies.ru" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="wainao.me" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="waisongcha.com" type=FWD
@@ -25349,6 +25354,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="xn--ruq8a011kt6y.xn--hxt814e" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="xn--sgt856gbjl.cc" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="xn--sjqr38j.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="xn--tiq30f9x7a5ym3tz.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="xn--tkry91n.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="xn--u2u927b.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="xn--ubt498knmf.com" type=FWD

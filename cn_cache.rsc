@@ -9603,6 +9603,7 @@
 /ipv6 firewall address-list add list=CN_IPV6 address=2402:8380::/32
 /ipv6 firewall address-list add list=CN_IPV6 address=2402:8420::/32
 /ipv6 firewall address-list add list=CN_IPV6 address=2402:85c0::/32
+/ipv6 firewall address-list add list=CN_IPV6 address=2402:8660::/32
 /ipv6 firewall address-list add list=CN_IPV6 address=2402:8800::/32
 /ipv6 firewall address-list add list=CN_IPV6 address=2402:8840::/32
 /ipv6 firewall address-list add list=CN_IPV6 address=2402:8900::/32
