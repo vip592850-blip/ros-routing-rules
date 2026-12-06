@@ -4773,6 +4773,9 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="bybit.biz" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="bybit.cloud" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="bybit.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="bybit.eu" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="bybit.kz" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="bybit.org" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="bybitglobal.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="bycbe.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="bycsi.com" type=FWD
@@ -8790,7 +8793,9 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="fetlife.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="ff.im" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="ffacebook.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="ffbbbdc6d3c353211fe2ba39c9f744cd.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="ffddff.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="ffe390afd658c19dcbf707e0597b846d.de" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="fffdm.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="fffucked.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="fflick.com" type=FWD
@@ -24979,6 +24984,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="wsjplus.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="wsjshop.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="wsjwine.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="wsot2022.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="wtfpass.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="wtfpeople.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="wtmobile.com" type=FWD
