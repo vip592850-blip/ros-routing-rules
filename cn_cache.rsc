@@ -8884,6 +8884,7 @@
 /ipv6 firewall address-list add list=CN_IPV6 address=2001:df7:6600::/48
 /ipv6 firewall address-list add list=CN_IPV6 address=2001:df7:d940::/48
 /ipv6 firewall address-list add list=CN_IPV6 address=2001:df7:e580::/48
+/ipv6 firewall address-list add list=CN_IPV6 address=2001:df7:fd40::/48
 /ipv6 firewall address-list add list=CN_IPV6 address=2001:e08::/32
 /ipv6 firewall address-list add list=CN_IPV6 address=2001:e18::/32
 /ipv6 firewall address-list add list=CN_IPV6 address=2001:e80::/32
