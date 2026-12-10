@@ -17068,7 +17068,6 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="ntp.t.ring.gr.jp" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="ntp.tohoku.ac.jp" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="ntp.tut.ac.jp" type=FWD
-/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="ntp.ufe.cz" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="ntp0.ring.gr.jp" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="ntp1.jst.mfeed.ad.jp" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="ntp1.plala.or.jp" type=FWD
@@ -19284,6 +19283,8 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="qwant.de" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="qwant.fr" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="qwant.it" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="qwen.ai" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="qwenlm.ai" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="qysg.cc" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="qysg7.buzz" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="qysg8.buzz" type=FWD
@@ -22497,7 +22498,6 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="time-messenger.ru" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="time.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="time.gov" type=FWD
-/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="time.nrc.ca" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="timefxapp.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="timelinestoryteller.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="timerbank.ru" type=FWD
@@ -26867,12 +26867,9 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="ntdofifreepc-tgc.cdn.hinet.net" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="ntdofifreetv-tgc.cdn.hinet.net" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="ntdofifreevcpc-tgc.cdn.hinet.net" type=FWD
-/ip dns static add forward-to=8.8.8.8 match-subdomain=no name="ntp-b.nist.gov" type=FWD
-/ip dns static add forward-to=8.8.8.8 match-subdomain=no name="ntp-c.colorado.edu" type=FWD
-/ip dns static add forward-to=8.8.8.8 match-subdomain=no name="ntp-d.nist.gov" type=FWD
-/ip dns static add forward-to=8.8.8.8 match-subdomain=no name="ntp-wwv.nist.gov" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="ntp.time.nl" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="ntp.ubuntu.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=no name="ntp.ufe.cz" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="ntp0.ntp-servers.net" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="ntp1.ntp-servers.net" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="ntp1.time.nl" type=FWD
@@ -27069,6 +27066,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="statics-marketingsites-eas-ms-com.akamaized.net" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="statics-marketingsites-eus-ms-com.akamaized.net" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="statics-marketingsites-wcus-ms-com.akamaized.net" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=no name="stdtime.gov.hk" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="steambroadcast.akamaized.net" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="steamcdn-a.akamaihd.net" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="steamcloudsweden.blob.core.windows.net" type=FWD
@@ -27111,11 +27109,16 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="time.apple.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="time.asia.apple.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="time.aws.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=no name="time.chu.nrc.ca" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="time.cloudflare.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="time.euro.apple.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="time.facebook.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="time.google.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=no name="time.hko.hk" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="time.nist.gov" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=no name="time.nrc.ca" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=no name="time.smg.gov.mo" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=no name="time.ufe.cz" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="time.windows.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="time1.facebook.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="time1.google.com" type=FWD
@@ -27160,11 +27163,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="ubistatic8-a.akamaihd.net" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="ubistatic9-a.akamaihd.net" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="ulrichsweb.serialssolutions.com" type=FWD
-/ip dns static add forward-to=8.8.8.8 match-subdomain=no name="ut1-time.colorado.edu" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="ut1-wwv.nist.gov" type=FWD
-/ip dns static add forward-to=8.8.8.8 match-subdomain=no name="utcnist.colorado.edu" type=FWD
-/ip dns static add forward-to=8.8.8.8 match-subdomain=no name="utcnist2.colorado.edu" type=FWD
-/ip dns static add forward-to=8.8.8.8 match-subdomain=no name="utcnist3.colorado.edu" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="uts-api.itunes.apple.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="ve-dash-uk-live.akamaized.net" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="ve-uhd-push-uk-live.akamaized.net" type=FWD
