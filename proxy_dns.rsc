@@ -4732,6 +4732,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="buycheapbeatsdreuk.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="buydrdrebeatbox.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="buyfast-paysmart.net" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="buygpt.pro" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="buyingfacebooklikes.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="buyitnow.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="buyitnow.net" type=FWD
