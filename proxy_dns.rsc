@@ -19285,6 +19285,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="qwant.fr" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="qwant.it" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="qwen.ai" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="qwen.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="qwenlm.ai" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="qysg.cc" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="qysg7.buzz" type=FWD
@@ -26560,7 +26561,11 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="afa7f374f51cc8991.awsglobalaccelerator.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="agb9r0ad.qllfkl.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="ai.google.dev" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=no name="aicode.clients.google.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=no name="aicode.clients6.google.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=no name="alkalicore-pa.clients.google.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="alkalicore-pa.clients6.google.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=no name="alkalimakersuite-pa.clients.google.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="alkalimakersuite-pa.clients6.google.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="alt1-mtalk.google.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="alt2-mtalk.google.com" type=FWD
@@ -26576,6 +26581,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="anime-rule34-world.b-cdn.net" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="antigravity-pa.googleapis.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="antigravity.googleapis.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=no name="antigravity.static.usercontent.goog" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="aod-pod-uk-live.akamaized.net" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="api-p.videomarket.jp" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="api.viu.now.com" type=FWD
@@ -27188,6 +27194,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="vscode.search.windows.net" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="vsmarketplacebadge.apphb.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="wb-agora-hydra-file-storage-k1.s3.amazonaws.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=no name="webchannel-alkalimakersuite-pa.clients.google.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="webchannel-alkalimakersuite-pa.clients6.google.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="weblive-hamivideo.cdn.hinet.net" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=no name="weblivea-hamivideo.cdn.hinet.net" type=FWD
