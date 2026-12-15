@@ -1318,6 +1318,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="alexanderstreet.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="alfa.me" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="alfabank.ru" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="alfabank.sale" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="alfabank.st" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="alfadirect.ru" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="alfera.com.hk" type=FWD
@@ -21872,6 +21873,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="t-ofp.ru" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="t-pulse.ru" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="t-splines.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="t-static-wv.ru" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="t-static.ru" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="t-stekovka.ru" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="t-tech.dev" type=FWD
@@ -21983,6 +21985,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="taylorfrancis.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="tb-esim.ru" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="tb.pro" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="tb.ru" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="tbank-online.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="tbank.ru" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="tbcollege.org" type=FWD
