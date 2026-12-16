@@ -22512,6 +22512,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="timestalks.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="timeweb.cloud" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="timeweb.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="timeweb.org" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="timeweb.tech" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="timewebcloud.kz" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="timi1.me" type=FWD
@@ -22976,11 +22977,14 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="tw-blog.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="tw.jiepang.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="tw01.org" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="tw1.ru" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="tw1.su" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="tw985.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="twapperkeeper.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="twaud.io" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="twavking.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="twblogger.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="twc1.net" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="twca.com.tw" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="twcomix.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="twcstorage.ru" type=FWD
@@ -23231,6 +23235,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="underhentai.net" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="underlords.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="underwoodammo.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="undetectable.ai" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="unext-info.jp" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="unext.co.jp" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="unext.jp" type=FWD
@@ -24579,6 +24584,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="webshare.io" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="website-files.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="website.new" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="webtm.ru" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="webtoons.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="webtoonscorp.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="webtype.com" type=FWD
@@ -26097,6 +26103,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="youtrannytube.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="youtu.be" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="youtube" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="youtube-3rd-party.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="youtube-nocookie.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="youtube.ae" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="youtube.al" type=FWD
