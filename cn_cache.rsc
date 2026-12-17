@@ -4361,7 +4361,6 @@
 /ip firewall address-list add list=CN_V4 address=103.205.116.0/22
 /ip firewall address-list add list=CN_V4 address=103.205.120.0/22
 /ip firewall address-list add list=CN_V4 address=103.205.136.0/22
-/ip firewall address-list add list=CN_V4 address=103.205.162.0/24
 /ip firewall address-list add list=CN_V4 address=103.205.188.0/22
 /ip firewall address-list add list=CN_V4 address=103.205.192.0/22
 /ip firewall address-list add list=CN_V4 address=103.205.196.0/22
@@ -8822,7 +8821,6 @@
 /ipv6 firewall address-list add list=CN_IPV6 address=2001:df0:9c0::/48
 /ipv6 firewall address-list add list=CN_IPV6 address=2001:df0:1bc0::/48
 /ipv6 firewall address-list add list=CN_IPV6 address=2001:df0:25c0::/48
-/ipv6 firewall address-list add list=CN_IPV6 address=2001:df0:2e00::/48
 /ipv6 firewall address-list add list=CN_IPV6 address=2001:df0:2e80::/48
 /ipv6 firewall address-list add list=CN_IPV6 address=2001:df0:59c0::/48
 /ipv6 firewall address-list add list=CN_IPV6 address=2001:df0:85c0::/48
