@@ -12997,6 +12997,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="itnel.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="itools.info" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="itripto.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="itsacg.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="itsbetterwhenyouwinit.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="itsfuck.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="itshidden.com" type=FWD

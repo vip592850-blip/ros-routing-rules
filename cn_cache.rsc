@@ -8920,7 +8920,6 @@
 /ipv6 firewall address-list add list=CN_IPV6 address=2400:3160::/32
 /ipv6 firewall address-list add list=CN_IPV6 address=2400:31c0::/32
 /ipv6 firewall address-list add list=CN_IPV6 address=2400:3200::/32
-/ipv6 firewall address-list add list=CN_IPV6 address=2400:3280::/32
 /ipv6 firewall address-list add list=CN_IPV6 address=2400:32c0::/32
 /ipv6 firewall address-list add list=CN_IPV6 address=2400:3340::/32
 /ipv6 firewall address-list add list=CN_IPV6 address=2400:33c0::/32
@@ -9340,7 +9339,6 @@
 /ipv6 firewall address-list add list=CN_IPV6 address=2401:9f80::/32
 /ipv6 firewall address-list add list=CN_IPV6 address=2401:9fa0::/32
 /ipv6 firewall address-list add list=CN_IPV6 address=2401:a140::/32
-/ipv6 firewall address-list add list=CN_IPV6 address=2401:a180::/32
 /ipv6 firewall address-list add list=CN_IPV6 address=2401:a2e0::/32
 /ipv6 firewall address-list add list=CN_IPV6 address=2401:a340::/32
 /ipv6 firewall address-list add list=CN_IPV6 address=2401:a3a0::/32
