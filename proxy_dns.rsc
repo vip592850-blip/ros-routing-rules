@@ -4384,6 +4384,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="boldgrid.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="bolehvpn.net" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="bollywoodlife.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="bolt.new" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="boltdns.net" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="bondagecomixxx.net" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="bondagesex-xxx.com" type=FWD
@@ -10571,6 +10572,8 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="gopivotal.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="gopivotal.net" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="goporngate.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="goq.co.jp" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="goqsystem.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="goragay.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="gordonmoore.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="goreforum.com" type=FWD
@@ -14353,6 +14356,9 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="lostbetsgames.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="lotcrap.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="louisvuitton.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="lovable.app" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="lovable.dev" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="lovableproject.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="lovart.ai" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="love-sextoys.co.uk" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="love4porn.com" type=FWD
@@ -20597,6 +20603,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="sh-xuxingda.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="sh83.xyz" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="shadbase.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="shadcn.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="shadeyouvpn.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="shadowcomplex.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="shadowlaunch.com" type=FWD
@@ -22987,6 +22994,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="turbogvideos.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="turbohide.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="turbopages.org" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="turborepo.dev" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="turborepo.org" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="turbotax.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="turkeyblocks.org" type=FWD
@@ -23450,6 +23458,9 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="v.gd" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="v.ps" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="v.recipes" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="v0.app" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="v0.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="v0.dev" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="v2.help" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="v2.hysteria.network" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="v2ex.co" type=FWD
@@ -23623,7 +23634,9 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="vepornhd.club" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="veporno.net" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="vercel-dns.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="vercel-insights.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="vercel-status.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="vercel-storage.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="vercel.app" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="vercel.blog" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="vercel.com" type=FWD
