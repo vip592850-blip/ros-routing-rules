@@ -2256,6 +2256,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="arabysexy.mobi" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="aranzadi.es" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="arcadewank.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="arcane.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="arcgis.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="arcgisonline.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="architectural-cadcam.com" type=FWD
@@ -2940,6 +2941,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="bandag.cc" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="bandag.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="bandcamp.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="bandletale.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="bandpage.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="bandwagonhost.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="bang-dream.com" type=FWD
@@ -3090,7 +3092,9 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="bdsmtv.cc" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="bearteach.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="beascoremodel.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="beastgames.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="beastiegals.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="beastphilanthropy.org" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="beastysexlinks.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="beastythumbs.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="beatbd.com" type=FWD
@@ -5889,6 +5893,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="compass-system.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="compass-systems.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="compass.is" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="competetft.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="compileheart.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="componentkit.org" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="compose-spec.io" type=FWD
@@ -7856,6 +7861,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="embs.org" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="emc.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="emcs.org" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="emea-competitiveops.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="emerald.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="emergingsolutions.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="emojipedia.org" type=FWD
@@ -8768,6 +8774,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="feacbooke.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="feacebook.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="feanonlinear.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="feastables.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="featurecam.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="fecbbok.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="fecbooc.com" type=FWD
@@ -11211,6 +11218,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="hexdocs.pm" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="hexieshe.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="hexieshe.xyz" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="hextechmayhem.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="hexxeh.net" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="hey.boo" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="heydoga.com" type=FWD
@@ -13805,6 +13813,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="kktv.com.tw" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="kktv.me" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="klik.me" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="kling.ai" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="kmdhyy.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="kmeleonbrowser.org" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="kmff17.com" type=FWD
@@ -14427,6 +14436,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="luckysrv.de" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="ludepress.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="lululu.one" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="lunchly.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="lunchwithpype.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="luoli.info" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="luotihg-tv.buzz" type=FWD
@@ -15981,6 +15991,9 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="mradx.net" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="mray.club" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="mrbdsm.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="mrbeast.store" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="mrbeastburger.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="mrbeastjobs.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="mrchewsasianbeaver.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="mrcong.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="mrdeepfakes.com" type=FWD
@@ -18427,6 +18440,8 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="playporngame.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="playporngames.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="playpornogames.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="playriftbound.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="playruneterra.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="playsexgames.xxx" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="playsexygame.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="playshow.io" type=FWD
@@ -19487,6 +19502,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="rcl07.xyz" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="rclon.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="rd.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="rdatasrv.net" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="rdb.ru" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="rdrom.ru" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="rds-yes.buzz" type=FWD
@@ -19723,6 +19739,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="rferl.org" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="rfi.fr" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="rfi.my" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="rgmerch.io" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="rgpub.io" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="rhodeislandbmw.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="rhyw.me" type=FWD
@@ -19735,19 +19752,25 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="rimg.com.tw" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="rinvdh7.xyz" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="riot-games.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="riot-store.co.kr" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="riot.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="riot.im" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="riot.net" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="riotcdn.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="riotcdn.net" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="riotesports.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="riotesportsdata.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="riotforgegames.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="riotgames.co.kr" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="riotgames.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="riotgames.info" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="riotgames.io" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="riotgames.jp" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="riotgames.net" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="riotgames.tv" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="riotpin.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="riotpoints.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="riotsports.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="ripple.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="riseup.net" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="risextube.com" type=FWD
@@ -21125,6 +21148,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="sonematic.net" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="sonemic.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="songjianjun.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="songofnunu.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="sonorousporn.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="sony" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="sony-africa.com" type=FWD
@@ -22058,6 +22082,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="teacherfucksteens.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="teachmyass.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="teachparentstech.org" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="teamfighttactics.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="teamneedforspeed.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="teamskeet.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="teamspeak-services.com" type=FWD
@@ -22151,6 +22176,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="tellapart.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="tellme.pw" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="tellmewhygame.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="tellstones.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="temetube.xyz" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="temp-mail.org" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="templatemonster.com" type=FWD
@@ -22310,6 +22336,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="theleakbay.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="thelegendarystarfy.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="thelittleslush.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="themageseeker.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="theman.in" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="themarvelexperiencetour.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="themathsfactor.com" type=FWD
@@ -22317,6 +22344,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="themercury.com.au" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="themessengeradelaide.com.au" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="themilfmovies.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="themostdangerousgames.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="themoviedb.org" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="thenationalpulse.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="thenewgirlspooping.com" type=FWD
@@ -23483,6 +23511,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="vagrantup.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="valeursactuelles.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="valor.com.br" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="valorantesports.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="valoreconomico.com.br" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="valorinveste.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="valorinveste.com.br" type=FWD
@@ -24872,6 +24901,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="wildeberris.ru" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="wildfanny.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="wildfreevideos.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="wildriftesports.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="wildxxxhardcore.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="wiley.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="wiliberes.ru" type=FWD
