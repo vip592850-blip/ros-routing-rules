@@ -24197,6 +24197,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="voicettank.org" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="vokevr.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="vol.moe" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="volna.top" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="volvo" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="volvo-truck.nl" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="volvo.ca" type=FWD
