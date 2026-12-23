@@ -10806,6 +10806,9 @@
 /ipv6 firewall address-list add list=CN_IPV6 address=2408:8000::/22
 /ipv6 firewall address-list add list=CN_IPV6 address=2408:8400::/22
 /ipv6 firewall address-list add list=CN_IPV6 address=2408:8800::/21
+/ipv6 firewall address-list add list=CN_IPV6 address=2408:9000::/20
+/ipv6 firewall address-list add list=CN_IPV6 address=2408:a000::/19
+/ipv6 firewall address-list add list=CN_IPV6 address=2408:c000::/18
 /ipv6 firewall address-list add list=CN_IPV6 address=2409:1000::/20
 /ipv6 firewall address-list add list=CN_IPV6 address=2409:2000::/21
 /ipv6 firewall address-list add list=CN_IPV6 address=2409:6000::/20
