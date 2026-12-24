@@ -3647,6 +3647,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="binance.vision" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="binanceapi.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="binancecnt.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="binancefuture.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="binanceru.net" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="binancezh.be" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="binancezh.biz" type=FWD
@@ -6607,6 +6608,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="delltechnologies.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="delltechnologiescapital.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="delltechnologiesworld.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="delta-dubbing.online" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="deltacredit.ru" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="deluxe.com.hk" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="delvenetworks.com" type=FWD
@@ -19618,6 +19620,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="redditspace.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="redditstatic.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="redditstatus.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="reddituploads.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="redfaptube.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="redgifs.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="redhat.com" type=FWD
@@ -23662,6 +23665,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="veporn.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="vepornhd.club" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="veporno.net" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="vercel-analytics.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="vercel-dns.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="vercel-insights.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="vercel-status.com" type=FWD
@@ -23671,6 +23675,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="vercel.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="vercel.dev" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="vercel.events" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="vercel.link" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="vercel.live" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="vercel.pub" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="vercel.sh" type=FWD

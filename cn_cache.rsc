@@ -5229,7 +5229,12 @@
 /ip firewall address-list add list=CN_V4 address=111.228.0.0/14
 /ip firewall address-list add list=CN_V4 address=111.235.96.0/19
 /ip firewall address-list add list=CN_V4 address=111.235.156.0/22
-/ip firewall address-list add list=CN_V4 address=111.235.160.0/19
+/ip firewall address-list add list=CN_V4 address=111.235.160.0/21
+/ip firewall address-list add list=CN_V4 address=111.235.168.0/22
+/ip firewall address-list add list=CN_V4 address=111.235.172.0/23
+/ip firewall address-list add list=CN_V4 address=111.235.174.0/24
+/ip firewall address-list add list=CN_V4 address=111.235.175.0/24
+/ip firewall address-list add list=CN_V4 address=111.235.176.0/20
 /ip firewall address-list add list=CN_V4 address=112.0.0.0/10
 /ip firewall address-list add list=CN_V4 address=112.64.0.0/15
 /ip firewall address-list add list=CN_V4 address=112.66.0.0/15
