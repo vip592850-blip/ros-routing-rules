@@ -24713,6 +24713,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="weldberies.ru" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="weldberres.ru" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="weldberric.ru" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="welib.gl" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="wellberes.ru" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="wellberies.ru" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="wellfuckedwife.com" type=FWD
