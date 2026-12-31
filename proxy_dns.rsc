@@ -939,6 +939,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="ads.yandex" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="ads.youtube.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="adsadvisor.io" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="adsbygoogle.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="adsense.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="adsense.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="adsensecustomsearchads.com" type=FWD
@@ -4003,6 +4004,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="blurams.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="blylq.buzz" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="blz-contentstack.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="blzstatic.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="bm-bank.ru" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="bmdru.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="bmi.ir" type=FWD
@@ -17303,6 +17305,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="nudelive.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="nudematurewomenpics.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="nudemilfporn.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="nudeov.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="nudes7.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="nudespree.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="nudeteen.org" type=FWD
@@ -19233,6 +19236,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="prostores.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="prostudiobeatscybersale.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="prothots.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="protobuf.dev" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="proton.me" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="protondb.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="protonmail.ch" type=FWD
@@ -20434,6 +20438,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="screenwisetrendspanel.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="screw-my-wife.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="scribd.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="scriptcat.org" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="scripts-for-ucoz.ru" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="scriptspot.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="scrolller.com" type=FWD
@@ -24331,6 +24336,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="vmwservices.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="vmwxw.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="vnanchoi.ca" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="vneshtbank.ru" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="vnet.link" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="vnware.net" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="voa.gov" type=FWD
@@ -25213,6 +25219,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="wordpress.tv" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="work2icu.org" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="workatruna.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="workbuddy.ai" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="workerempowerment.org" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="workers.dev" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="workplace.com" type=FWD
