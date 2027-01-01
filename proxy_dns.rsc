@@ -23118,6 +23118,7 @@
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="tsundora.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="tsuradou.noonvob.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="tsyum.com" type=FWD
+/ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="tt.ru" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="tt1069.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="ttcdn-us.com" type=FWD
 /ip dns static add forward-to=8.8.8.8 match-subdomain=yes name="ttl.com.tw" type=FWD
